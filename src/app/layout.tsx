@@ -24,6 +24,12 @@ export const metadata: Metadata = {
   },
 };
 
+// The seasonal mode depends on the current date, but this route has no dynamic
+// APIs, so Next would otherwise prerender it once at build time and serve that
+// HTML forever. Revalidate hourly; ModeProvider corrects any residual staleness
+// on the client.
+export const revalidate = 3600;
+
 export default function RootLayout({
   children,
 }: {

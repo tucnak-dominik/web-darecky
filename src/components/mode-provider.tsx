@@ -1,7 +1,7 @@
 'use client';
 
 import { createContext, useContext, useEffect, useState } from 'react';
-import type { Mode } from '@/lib/mode';
+import { type Mode, resolveMode } from '@/lib/mode';
 import { modeConfig } from '@/lib/mode-config';
 
 type ModeContextValue = {
@@ -23,19 +23,29 @@ export function ModeProvider({
   children: React.ReactNode;
 }) {
   const [override, setOverrideState] = useState<Mode | null>(null);
+  const [clientMode, setClientMode] = useState<Mode | null>(null);
 
   useEffect(() => {
     const stored = localStorage.getItem(STORAGE_KEY);
     if (stored && stored in modeConfig) setOverrideState(stored as Mode);
   }, []);
 
+  // `serverMode` comes from statically prerendered HTML and can be as old as
+  // the last build/revalidation. Recompute from the visitor's clock on mount so
+  // the mode is never stale. resolveMode normalizes to Europe/Prague itself, so
+  // the visitor's own timezone does not matter.
+  useEffect(() => {
+    setClientMode(resolveMode(new Date()));
+  }, []);
+
+  const effectiveMode = override ?? clientMode ?? serverMode;
+
   useEffect(() => {
     const root = document.documentElement;
     const allClasses = Object.values(modeConfig).map((c) => c.cssClass);
     for (const c of allClasses) root.classList.remove(c);
-    const active = override ?? serverMode;
-    root.classList.add(modeConfig[active].cssClass);
-  }, [override, serverMode]);
+    root.classList.add(modeConfig[effectiveMode].cssClass);
+  }, [effectiveMode]);
 
   const setOverride = (m: Mode | null) => {
     if (m) localStorage.setItem(STORAGE_KEY, m);
@@ -47,7 +57,7 @@ export function ModeProvider({
     <ModeContext.Provider
       value={{
         serverMode,
-        effectiveMode: override ?? serverMode,
+        effectiveMode,
         override,
         setOverride,
       }}
