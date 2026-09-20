@@ -222,16 +222,6 @@ export const products: Product[] = [
     addedAt: TODAY,
   },
   {
-    id: 'moschino-toy-boy-edp',
-    name: 'Moschino Toy Boy — parfémovaná voda',
-    description: 'Tuto parfémovanou vodu jsem využíval celý rok.',
-    price: 1185,
-    category: 'medium',
-    images: [`${IMG_BASE}/toy-boy___200115.webp`],
-    buyUrl: 'https://www.notino.cz/moschino/toy-boy-parfemovana-voda-pro-muze/',
-    addedAt: TODAY,
-  },
-  {
     id: 'borderlands-4-ps5',
     name: 'Borderlands 4 (PS5)',
     description: 'Pokračování oblíbené série looter-shooterů.',
@@ -434,17 +424,6 @@ export const products: Product[] = [
     addedAt: TODAY,
   },
   {
-    id: 'vilgain-elektrolyty',
-    name: 'Vilgain Elektrolyty (malinová limonáda, 320 g)',
-    description:
-      'Doplnění minerálů během horka nebo po cvičení. Pro slevu napiš Míše.',
-    price: 399,
-    category: 'small',
-    images: [`${IMG_BASE}/vilgain-elektrolyty.webp`],
-    buyUrl: 'https://aktin.cz/vilgain-elektrolyty-2/malinova-limonada-320-g-45168',
-    addedAt: TODAY,
-  },
-  {
     id: 'vilgain-ashwagandha',
     name: 'Vilgain Ashwagandha (90 kapslí)',
     description:
@@ -511,14 +490,14 @@ export const products: Product[] = [
     addedAt: TODAY,
   },
   {
-    id: 'vilgain-grass-fed-whey-isolate',
-    name: 'Vilgain Grass Fed Whey Protein Isolate (vanilka, 1 kg)',
+    id: 'vilgain-elektrolyty-eaa',
+    name: 'Vilgain Elektrolyty EAA (hořký pomeranč, 400 g)',
     description:
-      'Prémiový whey isolát z mléka travou krmených krav. Pro slevu napiš Míše.',
-    price: 1199,
+      'Elektrolyty s EAA aminokyselinami — doplnění minerálů po cvičení. Pro slevu napiš Míše.',
+    price: 549,
     category: 'medium',
-    images: [`${IMG_BASE}/vilgain-whey-isolate.webp`],
-    buyUrl: 'https://aktin.cz/vilgain-grass-fed-whey-protein-isolate/vanilka-1-000-g-41892',
+    images: [`${IMG_BASE}/vilgain-elektrolyty-eaa.webp`],
+    buyUrl: 'https://aktin.cz/vilgain-elektrolyty-eaa/horky-pomeranc-400-g-46455',
     addedAt: TODAY,
   },
 ];
