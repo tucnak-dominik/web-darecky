@@ -231,6 +231,18 @@ export const products: Product[] = [
     buyUrl: 'https://www.alza.cz/gaming/borderlands-4-ps5-d12509018.htm',
     addedAt: TODAY,
   },
+  {
+    id: 'smartfuel-vitamin-d3-k2',
+    name: 'SmartFuel Vitamin D3 + K2 (5000 IU, MK-7, 100 kapslí)',
+    description:
+      'Déčko s K2 jako MK-7 — zásoba na celou zimu, jedna kapsle denně.',
+    price: 589,
+    category: 'medium',
+    images: [`${IMG_BASE}/smartfuel-vitamin-d3-k2.jpg`],
+    buyUrl:
+      'https://www.fitness007.cz/smartfuel-vitamin-d3-k2-d3-5000-iu-k2-jako-mk-7-100-kapsli/',
+    addedAt: TODAY,
+  },
 
   // ── 🎀 Větší radost (2 000 – 4 999 Kč) ───────────────────
   {
