@@ -77,6 +77,18 @@ export const products: Product[] = [
       'https://www.notino.cz/borotalco/men-dry-deodorant-ve-spreji-72h/p-16179053/',
     addedAt: '2026-05-30',
   },
+  {
+    id: 'dr-jackson-antidot-medium',
+    name: 'Dr Jackson Antidot 1.1 Medium Matt — vosk na vlasy (100 ml)',
+    description:
+      'Barber vosk se střední fixací a matným finišem. Účes drží, ale nevypadá jako přilepený.',
+    price: 189,
+    category: 'small',
+    images: [`${IMG_BASE}/dr-jackson-antidot-medium.webp`],
+    buyUrl:
+      'https://www.tetadrogerie.cz/eshop/katalog/dr-jackson-vosk-na-vlasy-100ml-medium',
+    addedAt: TODAY,
+  },
 
   // ── 🎁 Hezký dárek (500 – 1 999 Kč) ──────────────────────
   {
@@ -210,8 +222,42 @@ export const products: Product[] = [
       'https://www.fitness007.cz/smartfuel-vitamin-d3-k2-d3-5000-iu-k2-jako-mk-7-100-kapsli/',
     addedAt: TODAY,
   },
+  {
+    id: 'oral-b-io-ultimate-clean-black-10',
+    name: 'Oral-B iO Ultimate Clean Black náhradní hlavice (4+6 ks)',
+    description:
+      'Zásoba náhradních hlavic k zubní kartáčce Oral-B iO na hodně dlouho dopředu.',
+    price: 1549,
+    category: 'medium',
+    images: [`${IMG_BASE}/oral-b-io-ultimate-clean-black.jpg`],
+    buyUrl:
+      'https://www.nazuby.cz/oral-b-io-ultimate-clean-black-nahradni-hlavice-4-6-ks',
+    addedAt: TODAY,
+  },
 
   // ── 🎀 Větší radost (2 000 – 4 999 Kč) ───────────────────
+  {
+    id: 'armani-stronger-with-you-absolutely',
+    name: 'Emporio Armani Stronger With You Absolutely',
+    description:
+      'Parfém pro muže — teplá, sladká a kořeněná vůně. Ideální na podzim a zimu.',
+    price: 2250,
+    category: 'large',
+    images: [`${IMG_BASE}/armani-stronger-with-you-absolutely.jpg`],
+    buyUrl:
+      'https://www.notino.cz/armani/emporio-stronger-with-you-absolutely-parfem-pro-muze/p-16067709/',
+    addedAt: TODAY,
+  },
+  {
+    id: 'gta-vi-ps5',
+    name: 'Grand Theft Auto VI (GTA 6) — PS5',
+    description: 'Nejočekávanější hra desetiletí. Vice City volá.',
+    price: 2299,
+    category: 'large',
+    images: [`${IMG_BASE}/gta-vi-ps5.jpg`],
+    buyUrl: 'https://www.alza.cz/gaming/gta-vi-ps5-d12917146.htm',
+    addedAt: TODAY,
+  },
   {
     id: 'lego-mars-rover-perseverance-42158',
     name: 'LEGO NASA Mars Rover Perseverance (42158)',
@@ -416,13 +462,14 @@ export const products: Product[] = [
   },
   {
     id: 'vilgain-micellar-casein',
-    name: 'Vilgain Micellar Casein Protein (jahoda, 1 kg)',
+    name: 'Vilgain Micellar Casein Protein (čokoláda, 1 kg)',
     description:
       'Kasein s pomalým uvolňováním na večer. Pro slevu napiš Míše.',
-    price: 749,
+    price: 899,
     category: 'medium',
-    images: [`${IMG_BASE}/vilgain-casein.webp`],
-    buyUrl: 'https://aktin.cz/vilgain-micellar-casein-protein/jahoda-1-000-g-46222',
+    images: [`${IMG_BASE}/vilgain-casein-cokolada.webp`],
+    buyUrl:
+      'https://aktin.cz/vilgain-micellar-casein-protein/cokolada-1-000-g-46224',
     addedAt: TODAY,
   },
   {
