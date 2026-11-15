@@ -77,17 +77,6 @@ export const products: Product[] = [
       'https://www.notino.cz/borotalco/men-dry-deodorant-ve-spreji-72h/p-16179053/',
     addedAt: '2026-05-30',
   },
-  {
-    id: 'taft-molding-clay',
-    name: 'Schwarzkopf Taft Looks Molding Clay',
-    description: 'Modelovací hlína na dokonalý účes.',
-    price: 175,
-    category: 'small',
-    images: [`${IMG_BASE}/STL158.webp`],
-    buyUrl:
-      'https://www.alza.cz/maxi/schwarzkopf-taft-looks-molding-clay-75-ml-d5301705.htm',
-    addedAt: TODAY,
-  },
 
   // ── 🎁 Hezký dárek (500 – 1 999 Kč) ──────────────────────
   {
@@ -132,18 +121,6 @@ export const products: Product[] = [
     category: 'medium',
     images: [`${IMG_BASE}/ukiyo-blossom-gin.jpg`],
     buyUrl: 'https://www.alkohol.cz/produkty/ukiyo-japanese-blosoom-gin-23214',
-    addedAt: TODAY,
-  },
-  {
-    id: 'ps5-dualsense-midnight-black',
-    name: 'PlayStation 5 DualSense ovladač — Midnight Black',
-    description:
-      'Druhý ovladač do PS5, černý. Aby šlo hrát kooperativně bez vyžebrávání kamarádova ovladače.',
-    price: 1399,
-    category: 'medium',
-    images: [`${IMG_BASE}/ps5-dualsense-black.jpg`],
-    buyUrl:
-      'https://www.alza.cz/gaming/playstation-5-dualsense-wireless-controller-midnight-black-d6485139.htm',
     addedAt: TODAY,
   },
   {
@@ -377,27 +354,6 @@ export const products: Product[] = [
     images: [`${IMG_BASE}/hamilton-khaki-field-bronze.jpg`],
     buyUrl:
       'https://www.hodinky-365.cz/hamilton-khaki-field-mechanical-bronze-h69459530-x1212397',
-    addedAt: TODAY,
-  },
-  {
-    id: 'iphone-17-pro-max-256',
-    name: 'Apple iPhone 17 Pro Max 256 GB',
-    description: 'Nový kousek z dílny Applu. Velký, pěkný, drahý.',
-    price: 34990,
-    category: 'premium',
-    images: [`${IMG_BASE}/RI056b1.webp`],
-    buyUrl: 'https://www.alza.cz/iphone-17-pro-max-256gb-stribrna-d13078799.htm',
-    addedAt: TODAY,
-  },
-  {
-    id: 'macbook-pro-14-m5',
-    name: 'MacBook Pro 14" M5 (2025) Stříbrný',
-    description:
-      'Nejnovější MacBook Pro 14" s čipem M5. Pracovní nástroj snů — kódování, video, 3D modely. Pro nejvážnější zájemce.',
-    price: 46990,
-    category: 'premium',
-    images: [`${IMG_BASE}/macbook-pro-14-m5.jpg`],
-    buyUrl: 'https://www.alza.cz/macbook-pro-14-m5-cz-2025-stribrny-d13128434.htm',
     addedAt: TODAY,
   },
 
