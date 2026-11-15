@@ -199,16 +199,6 @@ export const products: Product[] = [
     addedAt: TODAY,
   },
   {
-    id: 'borderlands-4-ps5',
-    name: 'Borderlands 4 (PS5)',
-    description: 'Pokračování oblíbené série looter-shooterů.',
-    price: 799,
-    category: 'medium',
-    images: [`${IMG_BASE}/PSV0756.webp`],
-    buyUrl: 'https://www.alza.cz/gaming/borderlands-4-ps5-d12509018.htm',
-    addedAt: TODAY,
-  },
-  {
     id: 'smartfuel-vitamin-d3-k2',
     name: 'SmartFuel Vitamin D3 + K2 (5000 IU, MK-7, 100 kapslí)',
     description:
