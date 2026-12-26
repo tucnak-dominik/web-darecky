@@ -355,7 +355,7 @@ export const products: Product[] = [
     name: 'Vilgain Vitamin D3 + K2 (30 ml)',
     description:
       'Tekuté déčko s K2 v MCT oleji — lepší vstřebatelnost, pumpička na dávkování. Pro slevu napiš Míše.',
-    price: 244,
+    price: 260,
     category: 'small',
     images: [`${IMG_BASE}/vilgain-vitamin-d3-k2.webp`],
     buyUrl: 'https://aktin.cz/vilgain-vitamin-d3-k2/30-ml-42453',
