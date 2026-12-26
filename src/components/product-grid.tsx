@@ -24,7 +24,7 @@ export function ProductGrid() {
       category: cat,
       products: allProducts
         .filter((p) => {
-          if (p.category !== cat) return false;
+          if (p.hidden || p.category !== cat) return false;
           if (activeCategory !== 'all' && activeCategory !== cat) return false;
           if (hideClaimed && claims[p.id]) return false;
           return true;

@@ -98,6 +98,7 @@ export type Product = {
   images: string[];       // array of paths (public/products/...) — single image v1
   buyUrl: string;         // external retailer URL
   addedAt: string;        // ISO date, for sorting "newest first"
+  hidden?: boolean;       // temporarily hidden from grid + claim API, kept in data
 };
 
 export const products: Product[] = [/* ... */];

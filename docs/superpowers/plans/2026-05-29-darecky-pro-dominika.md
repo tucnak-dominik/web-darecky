@@ -484,6 +484,7 @@ export type Product = {
   images: string[];
   buyUrl: string;
   addedAt: string;
+  hidden?: boolean;
 };
 ```
 

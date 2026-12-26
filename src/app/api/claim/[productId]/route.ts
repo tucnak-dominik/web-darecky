@@ -8,7 +8,9 @@ import {
 import { claimWriteLimiter, getClientIp } from '@/lib/ratelimit';
 import { redisConfigured } from '@/lib/redis';
 
-const validIds = new Set(products.map((p) => p.id));
+const validIds = new Set(
+  products.filter((p) => !p.hidden).map((p) => p.id),
+);
 
 function validate(id: string) {
   if (!validIds.has(id)) {

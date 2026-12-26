@@ -15,4 +15,6 @@ export type Product = {
    *  whole product (with letterboxing). Use `cover` when the photo is a
    *  full-bleed lifestyle shot where cropping is fine. */
   imageFit?: ImageFit;
+  /** Temporarily hidden from the wishlist (kept in data for later re-enable). */
+  hidden?: boolean;
 };

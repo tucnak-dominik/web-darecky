@@ -157,18 +157,6 @@ export const products: Product[] = [
     addedAt: TODAY,
   },
   {
-    id: 'kolo-casu-7-koruna-mecu',
-    name: 'Kolo času: Koruna mečů (7. díl)',
-    description:
-      'Sedmý díl ságy — pouze pokud už mám 4., 5. a 6. díl, ať mi navazují.',
-    price: 805,
-    category: 'medium',
-    images: [`${IMG_BASE}/koruna-z-mecu-1.jpg`],
-    buyUrl:
-      'https://www.knihydobrovsky.cz/kniha/kolo-casu-koruna-mecu-731242188',
-    addedAt: TODAY,
-  },
-  {
     id: 'seladon-barbers-club-poukaz',
     name: 'Poukaz do Seladon Barbers Club',
     description: 'Úprava vlasů a vousů od profíků.',
@@ -176,17 +164,6 @@ export const products: Product[] = [
     category: 'medium',
     images: [`${IMG_BASE}/DSC08799.jpg`],
     buyUrl: 'https://maps.app.goo.gl/9FgKboeY7wZ7JKWe9',
-    addedAt: TODAY,
-  },
-  {
-    id: 'kolo-casu-5-ohen-z-nebes',
-    name: 'Kolo času: Oheň z nebes (5. díl)',
-    description: 'Pátý díl ságy — pouze pokud už mám 4. díl, ať navazují.',
-    price: 894,
-    category: 'medium',
-    images: [`${IMG_BASE}/kolo-casu-ohen-z-nebes-9788024292830_5.jpg`],
-    buyUrl:
-      'https://www.knihydobrovsky.cz/kniha/kolo-casu-ohen-z-nebes-559031964',
     addedAt: TODAY,
   },
   {
@@ -208,18 +185,6 @@ export const products: Product[] = [
     category: 'medium',
     images: [`${IMG_BASE}/10331.webp`],
     buyUrl: 'https://www.lego.com/cs-cz/product/kingfisher-bird-10331',
-    addedAt: TODAY,
-  },
-  {
-    id: 'smartfuel-vitamin-d3-k2',
-    name: 'SmartFuel Vitamin D3 + K2 (5000 IU, MK-7, 100 kapslí)',
-    description:
-      'Déčko s K2 jako MK-7 — zásoba na celou zimu, jedna kapsle denně.',
-    price: 589,
-    category: 'medium',
-    images: [`${IMG_BASE}/smartfuel-vitamin-d3-k2.jpg`],
-    buyUrl:
-      'https://www.fitness007.cz/smartfuel-vitamin-d3-k2-d3-5000-iu-k2-jako-mk-7-100-kapsli/',
     addedAt: TODAY,
   },
   {
@@ -246,16 +211,6 @@ export const products: Product[] = [
     images: [`${IMG_BASE}/armani-stronger-with-you-absolutely.jpg`],
     buyUrl:
       'https://www.notino.cz/armani/emporio-stronger-with-you-absolutely-parfem-pro-muze/p-16067709/',
-    addedAt: TODAY,
-  },
-  {
-    id: 'gta-vi-ps5',
-    name: 'Grand Theft Auto VI (GTA 6) — PS5',
-    description: 'Nejočekávanější hra desetiletí. Vice City volá.',
-    price: 2299,
-    category: 'large',
-    images: [`${IMG_BASE}/gta-vi-ps5.jpg`],
-    buyUrl: 'https://www.alza.cz/gaming/gta-vi-ps5-d12917146.htm',
     addedAt: TODAY,
   },
   {
@@ -301,6 +256,7 @@ export const products: Product[] = [
     images: [`${IMG_BASE}/RFP-square.jpg`],
     buyUrl: 'https://rockforpeople.cz/tickets/',
     addedAt: TODAY,
+    hidden: true,
   },
   {
     id: 'lego-concorde-10318',
@@ -394,6 +350,17 @@ export const products: Product[] = [
   },
 
   // ── 💪 Vilgain (Aktin) — sleva přes Míšu ──────────────────
+  {
+    id: 'vilgain-vitamin-d3-k2',
+    name: 'Vilgain Vitamin D3 + K2 (30 ml)',
+    description:
+      'Tekuté déčko s K2 v MCT oleji — lepší vstřebatelnost, pumpička na dávkování. Pro slevu napiš Míše.',
+    price: 244,
+    category: 'small',
+    images: [`${IMG_BASE}/vilgain-vitamin-d3-k2.webp`],
+    buyUrl: 'https://aktin.cz/vilgain-vitamin-d3-k2/30-ml-42453',
+    addedAt: '2026-12-26',
+  },
   {
     id: 'vilgain-gaba',
     name: 'Vilgain GABA (90 kapslí)',
